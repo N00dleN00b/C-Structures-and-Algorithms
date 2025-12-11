@@ -1,4 +1,4 @@
-```markdown
+
 # C Programming: Arrays, Structures, and Linked Lists
 
 A systems programming project demonstrating low-level memory management and data structure implementation in C.
